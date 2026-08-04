@@ -1,0 +1,26 @@
+Lakshmi Menon
+lakshmi.menon.ops@gmail.com | +91 93210 98765 | Bengaluru, India
+
+SUMMARY
+DevOps engineer with 5 years of experience managing cloud infrastructure
+and deployment pipelines, primarily on AWS.
+
+SKILLS
+AWS, Terraform, Kubernetes, Docker, Jenkins, CI/CD, Linux, Bash, Git,
+Python (scripting)
+
+EXPERIENCE
+DevOps Engineer, InfraCore Systems (2021 - Present)
+- Managed AWS infrastructure using Terraform (EC2, S3, RDS, VPC)
+- Ran Kubernetes clusters for containerized microservices
+- Built Jenkins CI/CD pipelines for multiple engineering teams
+- Wrote Bash and Python scripts to automate infrastructure tasks
+
+Systems Engineer, NetGrid Solutions (2019 - 2021)
+- Maintained Linux servers and monitoring for production systems
+
+I have 5 years of experience in DevOps and infrastructure engineering.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication
+NIT Calicut (2015 - 2019)

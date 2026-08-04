@@ -1,0 +1,377 @@
+{
+  "job_requirements": {
+    "required_skills": [
+      "django",
+      "flask",
+      "python",
+      "rest api",
+      "sql"
+    ],
+    "preferred_skills": [
+      "aws",
+      "celery",
+      "ci/cd",
+      "docker",
+      "git",
+      "kubernetes",
+      "microservices",
+      "redis",
+      "testing"
+    ],
+    "min_experience_years": 3.0,
+    "min_education": "bachelor"
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "name": "Vikram Singh",
+      "source_file": "resume_06_vikram_singh.pdf",
+      "email": "vikram.singh.eng@gmail.com",
+      "phone": "+91 97654 3210",
+      "final_score": 77.78,
+      "text_similarity": 0.2594,
+      "skill_score": 1.0,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "django",
+        "flask",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [],
+      "matched_preferred_skills": [
+        "aws",
+        "celery",
+        "ci/cd",
+        "docker",
+        "git",
+        "kubernetes",
+        "microservices",
+        "redis",
+        "testing"
+      ],
+      "candidate_experience_years": 8.0,
+      "candidate_education": "master",
+      "reasoning": "Matches 5/5 required skills (django, flask, python, rest api, sql). Bonus skills: aws, celery, ci/cd, docker, git, kubernetes, microservices, redis, testing. Meets the 3-year experience bar (8 yrs stated)."
+    },
+    {
+      "rank": 2,
+      "name": "Ananya Rao",
+      "source_file": "resume_01_ananya_rao.pdf",
+      "email": "ananya.rao.dev@gmail.com",
+      "phone": "+91 98765 4321",
+      "final_score": 69.64,
+      "text_similarity": 0.3081,
+      "skill_score": 0.76,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "django",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "flask"
+      ],
+      "matched_preferred_skills": [
+        "aws",
+        "ci/cd",
+        "docker",
+        "git",
+        "redis",
+        "testing"
+      ],
+      "candidate_experience_years": 5.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 4/5 required skills (django, python, rest api, sql). Missing: flask. Bonus skills: aws, ci/cd, docker, git, redis, testing. Meets the 3-year experience bar (5 yrs stated)."
+    },
+    {
+      "rank": 3,
+      "name": "Rohan Gupta",
+      "source_file": "resume_11_rohan_gupta.txt",
+      "email": "rohan.gupta.dev@gmail.com",
+      "phone": "+91 92109 8765",
+      "final_score": 67.84,
+      "text_similarity": 0.248,
+      "skill_score": 0.76,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "flask",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django"
+      ],
+      "matched_preferred_skills": [
+        "ci/cd",
+        "docker",
+        "git",
+        "microservices",
+        "redis",
+        "testing"
+      ],
+      "candidate_experience_years": 3.5,
+      "candidate_education": "master",
+      "reasoning": "Matches 4/5 required skills (flask, python, rest api, sql). Missing: django. Bonus skills: ci/cd, docker, git, microservices, redis, testing. Meets the 3-year experience bar (3.5 yrs stated)."
+    },
+    {
+      "rank": 4,
+      "name": "Karthik Das",
+      "source_file": "resume_02_karthik_das.docx",
+      "email": "karthik.das91@outlook.com",
+      "phone": "+91 90000 1122",
+      "final_score": 64.18,
+      "text_similarity": 0.2594,
+      "skill_score": 0.66,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "flask",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django"
+      ],
+      "matched_preferred_skills": [
+        "docker",
+        "git",
+        "testing"
+      ],
+      "candidate_experience_years": 3.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 4/5 required skills (flask, python, rest api, sql). Missing: django. Bonus skills: docker, git, testing. Meets the 3-year experience bar (3 yrs stated)."
+    },
+    {
+      "rank": 5,
+      "name": "Fatima Khan",
+      "source_file": "resume_08_fatima_khan.docx",
+      "email": "fatima.khan.dev@gmail.com",
+      "phone": "+91 95432 1098",
+      "final_score": 62.05,
+      "text_similarity": 0.1882,
+      "skill_score": 0.66,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "flask",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django"
+      ],
+      "matched_preferred_skills": [
+        "docker",
+        "git",
+        "testing"
+      ],
+      "candidate_experience_years": 4.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 4/5 required skills (flask, python, rest api, sql). Missing: django. Bonus skills: docker, git, testing. Meets the 3-year experience bar (4 yrs stated)."
+    },
+    {
+      "rank": 6,
+      "name": "Suresh Nair",
+      "source_file": "resume_07_suresh_nair.txt",
+      "email": "suresh.nair.java@gmail.com",
+      "phone": "+91 96543 2109",
+      "final_score": 52.73,
+      "text_similarity": 0.1089,
+      "skill_score": 0.4867,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django",
+        "flask"
+      ],
+      "matched_preferred_skills": [
+        "ci/cd",
+        "git"
+      ],
+      "candidate_experience_years": 6.0,
+      "candidate_education": "master",
+      "reasoning": "Matches 3/5 required skills (python, rest api, sql). Missing: django, flask. Bonus skills: ci/cd, git. Meets the 3-year experience bar (6 yrs stated)."
+    },
+    {
+      "rank": 7,
+      "name": "Lakshmi Menon",
+      "source_file": "resume_10_lakshmi_menon.txt",
+      "email": "lakshmi.menon.ops@gmail.com",
+      "phone": "+91 93210 9876",
+      "final_score": 48.68,
+      "text_similarity": 0.1695,
+      "skill_score": 0.34,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "python"
+      ],
+      "missing_required_skills": [
+        "django",
+        "flask",
+        "rest api",
+        "sql"
+      ],
+      "matched_preferred_skills": [
+        "aws",
+        "ci/cd",
+        "docker",
+        "git",
+        "kubernetes",
+        "microservices"
+      ],
+      "candidate_experience_years": 5.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 1/5 required skills (python). Missing: django, flask, rest api, sql. Bonus skills: aws, ci/cd, docker, git, kubernetes, microservices. Meets the 3-year experience bar (5 yrs stated)."
+    },
+    {
+      "rank": 8,
+      "name": "Sneha Reddy",
+      "source_file": "resume_12_sneha_reddy.txt",
+      "email": "sneha.reddy.php@gmail.com",
+      "phone": "+91 91098 7654",
+      "final_score": 45.6,
+      "text_similarity": 0.1024,
+      "skill_score": 0.3133,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django",
+        "flask",
+        "python"
+      ],
+      "matched_preferred_skills": [
+        "git"
+      ],
+      "candidate_experience_years": 4.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 2/5 required skills (rest api, sql). Missing: django, flask, python. Bonus skills: git. Meets the 3-year experience bar (4 yrs stated)."
+    },
+    {
+      "rank": 9,
+      "name": "Neha Sharma",
+      "source_file": "resume_03_neha_sharma.txt",
+      "email": "neha.sharma.cs@gmail.com",
+      "phone": "+91 91234 5678",
+      "final_score": 44.59,
+      "text_similarity": 0.1396,
+      "skill_score": 0.5933,
+      "experience_score": 0.3333,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "django",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "flask"
+      ],
+      "matched_preferred_skills": [
+        "git"
+      ],
+      "candidate_experience_years": 1.0,
+      "candidate_education": "bachelor",
+      "reasoning": "Matches 4/5 required skills (django, python, rest api, sql). Missing: flask. Bonus skills: git. Below the 3-year experience bar (1 yrs stated)."
+    },
+    {
+      "rank": 10,
+      "name": "Priya Iyer",
+      "source_file": "resume_05_priya_iyer.txt",
+      "email": "priya.iyer.ml@gmail.com",
+      "phone": "+91 98123 4567",
+      "final_score": 44.31,
+      "text_similarity": 0.0591,
+      "skill_score": 0.3133,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "python",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django",
+        "flask",
+        "rest api"
+      ],
+      "matched_preferred_skills": [
+        "git"
+      ],
+      "candidate_experience_years": 4.0,
+      "candidate_education": "master",
+      "reasoning": "Matches 2/5 required skills (python, sql). Missing: django, flask, rest api. Bonus skills: git. Meets the 3-year experience bar (4 yrs stated)."
+    },
+    {
+      "rank": 11,
+      "name": "Rahul Mehta",
+      "source_file": "resume_04_rahul_mehta.txt",
+      "email": "rahul.mehta.fe@gmail.com",
+      "phone": "+91 99887 7665",
+      "final_score": 40.93,
+      "text_similarity": 0.1333,
+      "skill_score": 0.1733,
+      "experience_score": 1.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "rest api"
+      ],
+      "missing_required_skills": [
+        "django",
+        "flask",
+        "python",
+        "sql"
+      ],
+      "matched_preferred_skills": [
+        "git"
+      ],
+      "candidate_experience_years": 4.0,
+      "candidate_education": "master",
+      "reasoning": "Matches 1/5 required skills (rest api). Missing: django, flask, python, sql. Bonus skills: git. Meets the 3-year experience bar (4 yrs stated)."
+    },
+    {
+      "rank": 12,
+      "name": "Arjun Verma",
+      "source_file": "resume_09_arjun_verma.txt",
+      "email": "arjun.verma.grad@gmail.com",
+      "phone": "+91 94321 0987",
+      "final_score": 37.73,
+      "text_similarity": 0.1331,
+      "skill_score": 0.5933,
+      "experience_score": 0.0,
+      "education_score": 1.0,
+      "matched_required_skills": [
+        "flask",
+        "python",
+        "rest api",
+        "sql"
+      ],
+      "missing_required_skills": [
+        "django"
+      ],
+      "matched_preferred_skills": [
+        "git"
+      ],
+      "candidate_experience_years": 0.0,
+      "candidate_education": "master",
+      "reasoning": "Matches 4/5 required skills (flask, python, rest api, sql). Missing: django. Bonus skills: git. No explicit years-of-experience statement found in the resume."
+    }
+  ]
+}

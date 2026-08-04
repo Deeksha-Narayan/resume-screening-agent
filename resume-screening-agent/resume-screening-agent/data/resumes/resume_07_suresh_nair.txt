@@ -1,0 +1,25 @@
+Suresh Nair
+suresh.nair.java@gmail.com | +91 96543 21098 | Kochi, India
+
+SUMMARY
+Backend developer with 6 years of experience primarily in Java and Spring
+Boot, with some recent exposure to Python scripting.
+
+SKILLS
+Java, Spring Boot, SQL, MySQL, Git, REST API, Python (scripting), Jenkins,
+Agile
+
+EXPERIENCE
+Senior Software Engineer, Coastal Systems Ltd (2019 - Present)
+- Built REST APIs using Java and Spring Boot for logistics platform
+- Wrote Python scripts for internal data migration and reporting tasks
+- Used Jenkins for CI/CD of Java services
+
+Software Engineer, Harbor Tech (2017 - 2019)
+- Developed backend modules in Java, integrated with MySQL
+
+I have 6 years of experience in software development.
+
+EDUCATION
+Bachelor of Technology in Information Technology
+Cochin University of Science and Technology (2013 - 2017)

@@ -1,0 +1,29 @@
+Rohan Gupta
+rohan.gupta.dev@gmail.com | +91 92109 87654 | Gurugram, India
+
+SUMMARY
+Backend developer with 3.5 years of experience building Python APIs, with
+a Master's degree in Computer Science.
+
+SKILLS
+Python, Flask, REST API, SQL, PostgreSQL, Docker, Git, Redis, CI/CD
+(GitHub Actions), unit testing (pytest)
+
+EXPERIENCE
+Backend Developer, OrbitPay Fintech (2022 - Present)
+- Built REST APIs using Flask for a payments platform
+- Designed PostgreSQL schemas and wrote optimized SQL queries
+- Introduced Redis caching for frequently accessed endpoints
+- Set up GitHub Actions CI/CD pipeline with pytest test suite
+- Used Docker for local development and staging deployments
+
+Junior Backend Developer, ByteBridge Technologies (2021 - 2022)
+- Maintained Flask microservices, fixed bugs, wrote unit tests
+
+I have 3.5 years of experience in backend development.
+
+EDUCATION
+Master of Technology in Computer Science
+IIT Delhi (2019 - 2021)
+Bachelor of Technology in Computer Science
+Punjab Engineering College (2015 - 2019)

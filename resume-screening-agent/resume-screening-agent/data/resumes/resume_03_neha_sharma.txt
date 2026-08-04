@@ -1,0 +1,25 @@
+Neha Sharma
+neha.sharma.cs@gmail.com | +91 91234 56780 | Pune, India
+
+SUMMARY
+Backend developer with 1 year of professional experience, familiar with
+Python and Django, looking to grow into a full backend role.
+
+SKILLS
+Python, Django, SQL (basic), Git, HTML/CSS
+
+EXPERIENCE
+Associate Software Engineer, Bytewave Systems (2025 - Present)
+- Worked on a Django web application, mostly on views and models
+- Fixed bugs and wrote small features under senior developer guidance
+- Used Git for version control
+
+I have 1 year of experience.
+
+PROJECTS
+- Built a personal blog application using Django and SQLite
+- Built a to-do list REST API using Django REST Framework (college project)
+
+EDUCATION
+Bachelor of Science in Computer Science
+Fergusson College, Pune (2021 - 2024)

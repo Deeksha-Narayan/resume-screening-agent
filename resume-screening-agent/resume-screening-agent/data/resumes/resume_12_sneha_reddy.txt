@@ -1,0 +1,24 @@
+Sneha Reddy
+sneha.reddy.php@gmail.com | +91 91098 76543 | Vijayawada, India
+
+SUMMARY
+Backend developer with 4 years of experience building web applications
+using PHP and Laravel.
+
+SKILLS
+PHP, Laravel, MySQL, REST API, Git, HTML/CSS, jQuery
+
+EXPERIENCE
+Backend Developer, ShopEase E-commerce (2021 - Present)
+- Built REST APIs using Laravel for an e-commerce platform
+- Designed and optimized MySQL database schemas
+- Used Git for version control
+
+Web Developer, LocalBiz Solutions (2020 - 2021)
+- Built websites using PHP and jQuery for small business clients
+
+I have 4 years of experience in web development.
+
+EDUCATION
+Bachelor of Technology in Information Technology
+JNTU Kakinada (2016 - 2020)

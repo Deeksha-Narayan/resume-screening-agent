@@ -1,0 +1,26 @@
+Priya Iyer
+priya.iyer.ml@gmail.com | +91 98123 45670 | Hyderabad, India
+
+SUMMARY
+Data scientist with 4 years of experience building machine learning models
+for demand forecasting and recommendation systems.
+
+SKILLS
+Python, pandas, numpy, scikit-learn, TensorFlow, PyTorch, SQL, data
+analysis, machine learning, Git
+
+EXPERIENCE
+Data Scientist, RetailIQ Analytics (2021 - Present)
+- Built demand forecasting models using scikit-learn and TensorFlow
+- Wrote data pipelines in Python and pandas for feature engineering
+- Queried large datasets using SQL
+
+Data Analyst, MarketPulse Research (2020 - 2021)
+- Performed exploratory data analysis using pandas and numpy
+- Built dashboards summarizing survey data
+
+I have 4 years of experience.
+
+EDUCATION
+Master of Science in Data Science
+IIIT Hyderabad (2018 - 2020)

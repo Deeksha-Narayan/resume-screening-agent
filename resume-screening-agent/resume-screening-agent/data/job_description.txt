@@ -1,0 +1,35 @@
+Job Title: Python Backend Developer
+
+Company: Rooman Tech Solutions
+Location: Bengaluru, India (Hybrid)
+Experience Required: 3+ years
+
+About the Role:
+We are looking for a Python Backend Developer to design, build, and maintain
+the server-side of our SaaS products. You will work closely with the
+frontend and DevOps teams to ship reliable, well-tested APIs.
+
+Required Skills:
+- Strong proficiency in Python
+- Experience building REST APIs using Django or Flask
+- Solid understanding of SQL and relational databases (PostgreSQL preferred)
+- Experience with Git and collaborative version control workflows
+- Familiarity with Docker for containerized deployments
+- Comfortable writing unit tests (pytest / unittest)
+
+Preferred (Nice to Have):
+- Experience with AWS (EC2, S3, Lambda)
+- Experience with Kubernetes
+- Experience with CI/CD pipelines (GitHub Actions, Jenkins, or similar)
+- Experience with Redis and/or Celery for background task processing
+- Exposure to microservices architecture
+
+Education: Bachelor's degree in Computer Science, Engineering, or a related
+field (or equivalent practical experience).
+
+Responsibilities:
+- Design and implement RESTful APIs and backend services
+- Write clean, tested, maintainable Python code
+- Optimize database queries and schema design
+- Collaborate with frontend engineers to integrate APIs
+- Participate in code reviews and on-call rotations

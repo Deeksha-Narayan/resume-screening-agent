@@ -1,0 +1,23 @@
+Arjun Verma
+arjun.verma.grad@gmail.com | +91 94321 09876 | Delhi, India
+
+SUMMARY
+Recent Computer Science graduate with internship experience in Python
+backend development, eager to start a full-time backend engineering role.
+
+SKILLS
+Python, Flask, SQL (basic), Git, HTML/CSS, REST API (learning)
+
+EXPERIENCE
+Backend Developer Intern, LaunchPad Startups (Summer 2025, 3 months)
+- Built a small Flask REST API for an internal tool as part of internship
+- Wrote basic SQL queries against a SQLite database
+- Used Git for version control
+
+PROJECTS
+- Personal expense tracker: Flask + SQLite REST API with basic auth
+- College capstone: Library management system using Python and MySQL
+
+EDUCATION
+Bachelor of Technology in Computer Science
+Delhi Technological University (2021 - 2025)
